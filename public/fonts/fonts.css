@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "SC Prosper Sans";
+  src: url("/fonts/SCProsperSans-Regular.woff2") format("woff2");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "SC Prosper Sans";
+  src: url("/fonts/SCProsperSans-Medium.woff2") format("woff2");
+  font-weight: 500;
+}
